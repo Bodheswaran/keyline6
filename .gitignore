@@ -1,0 +1,21 @@
+# Temporary local test identities, trust stores, and encrypted outbox dirs
+tmp-*/
+*.tmp
+
+# Ad-hoc local root test builds
+keyline6.exe
+keyline6
+*.test
+*.out
+coverage.txt
+
+# Keep release checksums tracked while ignoring large prebuilt binaries for GitHub Releases
+dist/*
+!dist/SHA256SUMS.txt
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+.env
